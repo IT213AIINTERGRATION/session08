@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: PTIT_CNTT1_IT213_Session08_Bai4
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:demo-key}

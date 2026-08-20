@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require
+    username: postgres.demouser
+    password: demopassword
+    hikari:
+      maximum-pool-size: 4
+      minimum-idle: 1
+      connection-timeout: 20000
+
+  ai:
+    vectorstore:
+      pgvector:
+        table-name: vector_store_crm
+        dimensions: 768
+
+logging:
+  level:
+    com.rikkei.ss8.b1: DEBUG
